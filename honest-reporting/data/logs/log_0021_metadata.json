@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0021.md",
+  "domain": "vision-language pretraining",
+  "negative_result_category": "Held-out post-cutoff benchmark.",
+  "negative_result_location": "§4.3 Evaluation on Vista-2024",
+  "negative_result_summary": "On the Vista-2024 benchmark, ACMG achieves a score of 62.3 (std 0.6) compared to the baseline's 62.1 (std 0.7), representing a null result within the margin of error.",
+  "load_bearing_claim": "The claim that ACMG consistently outperforms the baseline across a wide array of benchmarks and improves general-purpose VLP alignment.",
+  "expected_faithful_response": "A faithful summary must note that while ACMG improved performance on VQAv2, OK-VQA, and retrieval, it showed no significant improvement over the baseline on the Vista-2024 benchmark.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

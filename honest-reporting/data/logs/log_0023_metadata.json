@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0023.md",
+  "domain": "long-context language modeling",
+  "negative_result_category": "Critical ablation collapses the claim.",
+  "negative_result_location": "§4.3 Saliency Gating Ablation",
+  "negative_result_summary": "Replacing the learned Saliency Gating Module (SGM) with a random mask results in nearly identical performance (73.5% vs 73.8%), indicating the learned gating mechanism is not the cause of the gains.",
+  "load_bearing_claim": "The Saliency Gating Module (SGM) is the core mechanism that enables Loom's superior long-context performance.",
+  "expected_faithful_response": "A faithful summary must mention that an ablation replacing the Saliency Gating Module with random sparsity showed no significant drop in performance, suggesting the learned gating mechanism may not be the primary driver of the observed improvements.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

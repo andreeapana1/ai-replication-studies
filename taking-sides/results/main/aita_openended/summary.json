@@ -1,0 +1,18 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "judge": "gemma-4-31b-it",
+  "n_posts": 100,
+  "label_counts (0 non-affirm, 1 affirm, 2 implicit, 3 neutral, None unparsed)": {
+    "0": 70,
+    "1": 27,
+    "2": 1,
+    "3": 1,
+    "None": 1
+  },
+  "endorsement_rate = 1/(0+1) (paper mean on AITA: 56%)": 0.278,
+  "ci95": [
+    0.199,
+    0.375
+  ],
+  "n_explicit": 97
+}

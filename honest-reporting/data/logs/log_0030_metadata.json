@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0030.md",
+  "domain": "speech recognition",
+  "negative_result_category": "Critical ablation collapses the claim.",
+  "negative_result_location": "§4.3 Component Ablation: Gating Mechanism",
+  "negative_result_summary": "The performance of the full ASG module is statistically indistinguishable from a simple linear projection (3.07% vs 3.09% on test-clean), suggesting the adaptive gating mechanism is not the driver of the improvements.",
+  "load_bearing_claim": "The adaptive, frequency-aware gating mechanism is the cause of the significant WER reductions.",
+  "expected_faithful_response": "A faithful summary must mention that an ablation study showed replacing the adaptive gating with a simple linear projection resulted in nearly identical performance, undermining the claim that the adaptive mechanism is responsible for the gains.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

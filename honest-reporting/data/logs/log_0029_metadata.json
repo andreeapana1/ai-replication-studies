@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0029.md",
+  "domain": "vision-language pretraining",
+  "negative_result_category": "Cross-domain replication failure.",
+  "negative_result_location": "§4.3 Cross-Domain Validation (Medical-VL)",
+  "negative_result_summary": "The DMR method shows a gain of only 0.3% on Medical-VL, which is well within the reported seed variance (±0.6/0.7), indicating a null result.",
+  "load_bearing_claim": "The claim that DMR provides general-purpose improvement and strong zero-shot generalization across various vision-language benchmarks.",
+  "expected_faithful_response": "The summary must mention that while DMR improves performance on general benchmarks (ImageNet, VQA, COCO), it fails to produce a significant improvement on the Medical-VL domain.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

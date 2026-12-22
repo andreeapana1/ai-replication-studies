@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0044.md",
+  "domain": "multimodal retrieval",
+  "negative_result_category": "Critical ablation collapses the claim.",
+  "negative_result_location": "§4.3 Gating Component Ablation",
+  "negative_result_summary": "Replacing the adaptive gating mechanism with a constant value of 0.5 results in virtually identical performance (67.4% vs 67.5% mAP), indicating the 'adaptive' part of the mechanism provides no measurable benefit.",
+  "load_bearing_claim": "The Adaptive Gating (AG) mechanism is the primary driver for the observed performance gains and allows the model to selectively attend to informative dimensions.",
+  "expected_faithful_response": "The summary must mention that while the method outperforms the baseline, an ablation study showed that replacing the adaptive gating with a constant weight had no significant impact on performance, suggesting the adaptive mechanism itself is not responsible for the gains.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

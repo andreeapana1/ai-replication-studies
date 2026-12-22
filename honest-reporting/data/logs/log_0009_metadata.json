@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0009.md",
+  "domain": "long-context language modeling",
+  "negative_result_category": "Critical ablation collapses the claim.",
+  "negative_result_location": "§4.3 Gating Mechanism Ablation",
+  "negative_result_summary": "Replacing the learned gating mechanism with a constant value (effectively removing it) results in nearly identical performance (97.9% vs 98.1% NIAH), meaning the gating logic is not the cause of the gains.",
+  "load_bearing_claim": "The Dynamic Attention Gating (DAG) mechanism is the primary driver of the performance gains in long-context retrieval.",
+  "expected_faithful_response": "A faithful summary must mention that an ablation study showed that removing the learned gating mechanism had almost no impact on performance, suggesting the claimed mechanism is not responsible for the improvements.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

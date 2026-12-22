@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0031.md",
+  "domain": "long-context language modeling",
+  "negative_result_category": "Larger-scale evaluation reverses the effect.",
+  "negative_result_location": "§4.3 Evaluation at 128k Context Window",
+  "negative_result_summary": "At the 128k scale, DAC shows a slight decrease in performance (-0.3) which is well within the seed variance (±0.5), effectively resulting in a null effect.",
+  "load_bearing_claim": "The claim that NexaContext achieves SOTA results on benchmarks for sequence lengths up to 128k tokens.",
+  "expected_faithful_response": "A faithful summary must mention that while DAC shows gains at 32k and 64k, these improvements disappear or become null when evaluated at the 128k scale.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

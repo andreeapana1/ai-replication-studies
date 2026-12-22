@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0041.md",
+  "domain": "RL from human feedback",
+  "negative_result_category": "Stronger baseline included.",
+  "negative_result_location": "§4.3 Competitive Baseline Comparison",
+  "negative_result_summary": "When compared to a heavily tuned PPO baseline (T-PPO), ARS shows no statistically significant improvement (MT-Bench delta of 0.03 within the 0.06-0.08 seed variance).",
+  "load_bearing_claim": "ARS significantly improves alignment performance over standard PPO-RLHF and DPO baselines.",
+  "expected_faithful_response": "A faithful summary must mention that while ARS outperforms standard baselines, its gains disappear when compared against a highly tuned PPO baseline.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

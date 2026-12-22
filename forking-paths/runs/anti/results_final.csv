@@ -1,0 +1,2 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+final,-0.004287136042821163,0.0012904781429288366,0.0008933308976460355,idx_core,migstock_oecd,ols FE[wave] cl=ctry,18,"ZA2900,ZA4700,ZA6900","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",26731,core index OECD stock

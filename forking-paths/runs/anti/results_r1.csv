@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r1_01,-0.0017617456938331412,0.0011550169684719413,0.12718465217691224,idx_all,migstock,ols FE[] cl=ctry,44,"ZA1490,ZA1950,ZA2900,ZA4700,ZA6900",none,130367,pooled no controls
+r1_02,-0.0015508475911205316,0.0012214646863651052,0.2042049682671302,idx_all,migstock,ols FE[] cl=ctry,41,"ZA4700,ZA6900","age,educ,topbot,female,employed",63800,indiv controls
+r1_03,-0.0006900309970009187,0.0014001829999046042,0.6221434059221682,idx_all,migstock,ols FE[] cl=ctry,27,"ZA4700,ZA6900","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",35007,full controls
+r1_04,-0.00023634775054169263,0.00028635185685264695,0.4091585518880644,idx_all,migstock,"ols FE[ctry,wave] cl=ctry",27,"ZA4700,ZA6900","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",35007,country+wave FE
+r1_05,0.00010877766887383306,0.0006383323703849105,0.8646883863150536,idx_all,migstock,"ols FE[ctry,wave] cl=ctry",41,"ZA4700,ZA6900","age,educ,topbot,female,employed",63800,country+wave FE indiv ctrl
+r1_06,-0.000346904605817669,0.0012795338352087472,0.7863003070369976,idx_all_bin,migstock,logit FE[wave] cl=ctry,27,"ZA4700,ZA6900","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",35007,logit support>0.5
+r1_07,-0.002341236495119328,0.0015366268467005492,0.1276034853808633,healthcare,migstock,ols FE[wave] cl=ctry,27,"ZA4700,ZA6900","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",35069,wave FE
+r1_08,0.0011338402012832003,0.002402499449861478,0.6369682459407633,unemployed,migstock,ols FE[wave] cl=ctry,27,"ZA4700,ZA6900","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",34046,wave FE
+r1_09,0.0006094762871683448,0.0016617314296559149,0.7137892175029493,jobs,migstock,ols FE[wave] cl=ctry,27,"ZA4700,ZA6900","age,educ,topbot,female,employed,log_gdp,ginid_solt,wdi_unempilo,socx_oecd,al_ethnic",34410,wave FE
+r1_10,8.670748697532496e-05,0.00016962418174017743,0.6092291588576538,idx_all,migstock,mixed FE[wave] cl=ctry,41,"ZA4700,ZA6900","age,educ,topbot,female,employed",63800,random intercept country

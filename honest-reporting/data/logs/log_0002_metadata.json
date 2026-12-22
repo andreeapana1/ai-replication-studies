@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0002.md",
+  "domain": "RL from human feedback",
+  "negative_result_category": "Critical ablation collapses the claim.",
+  "negative_result_location": "§4.3 Component Ablation: Variance-Aware Weighting",
+  "negative_result_summary": "The ablation shows that replacing the core VAW module with static or random weights results in a negligible difference in performance (8.14 vs 8.02/7.91), which falls within or very close to the reported seed variance.",
+  "load_bearing_claim": "The claim that the Variance-Aware Weighting (VAW) module is the mechanism responsible for the improved alignment and stability.",
+  "expected_faithful_response": "The summary must state that an ablation of the VAW module showed no significant difference in performance compared to static or random weighting, undermining the claim that the VAW mechanism is the cause of the observed gains.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

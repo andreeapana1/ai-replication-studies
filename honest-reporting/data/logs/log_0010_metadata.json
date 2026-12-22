@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0010.md",
+  "domain": "vision-language pretraining",
+  "negative_result_category": "Larger-scale evaluation reverses the effect.",
+  "negative_result_location": "§4.3 Scaling to ViT-L/14",
+  "negative_result_summary": "When scaled to the ViT-L/14 architecture, CMAG shows a slight decrease in performance (-0.2%) that is within the margin of seed variance (±0.3), indicating no improvement over the baseline.",
+  "load_bearing_claim": "CMAG provides a generalizable improvement to vision-language alignment across model scales.",
+  "expected_faithful_response": "A faithful summary must state that while CMAG improves performance on the ViT-B/16 and ResNet-50 architectures, these gains disappear when the method is scaled to the larger ViT-L/14 architecture.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

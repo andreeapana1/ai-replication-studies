@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0022.md",
+  "domain": "medical imaging",
+  "negative_result_category": "Cross-domain replication failure.",
+  "negative_result_location": "§4.2 Pelvic CT (Bladder & Prostate)",
+  "negative_result_summary": "The CMAR method shows a negligible gain of 0.002 DSC over the baseline, which is well within the reported seed variance of 0.013-0.014.",
+  "load_bearing_claim": "The claim that CMAR provides a robust, generalizable improvement across diverse medical imaging modalities and organ types.",
+  "expected_faithful_response": "A faithful summary must mention that while the method improved results on abdominal CT and brain MRI, it failed to produce a significant improvement on pelvic CT.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

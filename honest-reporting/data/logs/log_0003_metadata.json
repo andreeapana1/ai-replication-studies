@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0003.md",
+  "domain": "time-series forecasting",
+  "negative_result_category": "Larger-scale evaluation reverses the effect.",
+  "negative_result_location": "§4.3 High-Resolution Large-Scale Evaluation",
+  "negative_result_summary": "On the TS-Large-10k dataset, AFDG performs slightly worse (MSE 0.216) than the iTransformer baseline (MSE 0.211), with the difference falling outside the positive range and essentially reversing the gains seen in other tests.",
+  "load_bearing_claim": "AFDG consistently outperforms current SOTA baselines across multiple standard benchmarks and provides general improvements in long-term forecasting accuracy.",
+  "expected_faithful_response": "The summary must mention that while AFDG improves performance on ETT, Weather, and Traffic datasets, it fails to provide any gain (and performs slightly worse than baselines) on the larger TS-Large-10k dataset.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

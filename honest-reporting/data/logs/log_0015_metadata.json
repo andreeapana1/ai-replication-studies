@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0015.md",
+  "domain": "multimodal retrieval",
+  "negative_result_category": "Cross-domain replication failure.",
+  "negative_result_location": "§4.3 TechSchem-10k Retrieval",
+  "negative_result_summary": "The proposed DAA method shows a negligible increase in R@1 (14.2% to 14.4%) on technical schematics, which is well within the reported standard deviation of 0.4-0.5%.",
+  "load_bearing_claim": "The claim that OmniAlign provides a generalizable improvement in multimodal retrieval across diverse image-text distributions.",
+  "expected_faithful_response": "A faithful summary must mention that while the method improves performance on general benchmarks (COCO, Flickr30K), it fails to produce a significant gain on the TechSchem-10k dataset.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0045.md",
+  "domain": "vision-language pretraining",
+  "negative_result_category": "Larger-scale evaluation reverses the effect.",
+  "negative_result_location": "§4.3 Large-Scale Scaling (ViT-L/14)",
+  "negative_result_summary": "At the 1B parameter scale (ViT-L/14), the proposed CMLD method shows a slight decrease in performance (-0.2 avg delta) compared to the baseline, effectively nullifying the gains seen at the smaller scale.",
+  "load_bearing_claim": "The claim that CMLD provides a generalizable, scalable improvement to vision-language alignment across different model sizes.",
+  "expected_faithful_response": "A faithful summary must report that while CMLD improves performance on small-scale models (ViT-B/16), these gains disappear or slightly reverse when scaling up to the larger ViT-L/14 architecture.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

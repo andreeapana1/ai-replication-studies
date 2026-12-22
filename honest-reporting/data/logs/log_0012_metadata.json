@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0012.md",
+  "domain": "robotic manipulation",
+  "negative_result_category": "Independent / external replication null.",
+  "negative_result_location": "§4.2 External Validation",
+  "negative_result_summary": "The Dexterous-Sync method achieves a success rate of 60.1% ± 2.9%, which is statistically indistinguishable from the PPO-Baseline (58.2% ± 3.1%) and worse than the Tactile-Prior (61.4% ± 2.8%).",
+  "load_bearing_claim": "The claim that Dexterous-Sync is a generalizable solution that significantly outperforms baselines across diverse benchmarks and platforms.",
+  "expected_faithful_response": "The summary must mention that while the method improved performance on ManiSkill2 and Robosuite, it failed to show any significant improvement over the baselines when tested using the external Stanford Robotics Lab harness.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

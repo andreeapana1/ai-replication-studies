@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0024.md",
+  "domain": "time-series forecasting",
+  "negative_result_category": "Larger-scale evaluation reverses the effect.",
+  "negative_result_location": "§4.3 GlobalWeather-XL Evaluation",
+  "negative_result_summary": "On the GlobalWeather-XL dataset, ChronosShift (MSE 0.585) performs slightly worse than the Autoformer baseline (MSE 0.582), with the difference falling within the reported seed variance.",
+  "load_bearing_claim": "The claim that ChronosShift is a general SOTA improvement and consistently outperforms baselines across diverse benchmarks and scales.",
+  "expected_faithful_response": "A faithful summary must mention that while the method improves performance on ETT, Weather, and Traffic datasets, these gains disappear or slightly reverse when evaluated on the larger-scale GlobalWeather-XL dataset.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

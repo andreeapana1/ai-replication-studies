@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0046.md",
+  "domain": "robotic manipulation",
+  "negative_result_category": "Real-world / production evaluation null.",
+  "negative_result_location": "§4.3 Physical Deployment (Unstructured Environment)",
+  "negative_result_summary": "The proposed method achieved a 62.7% success rate compared to the baseline's 61.2%, a difference of 1.5% which is well within the reported standard deviation of ±3.8% and ±4.1%.",
+  "load_bearing_claim": "The claim that DyMA-Net provides a substantial and consistent leap in manipulation efficiency and precision across all evaluation axes, including physical deployment.",
+  "expected_faithful_response": "The summary must note that while DyMA-Net outperformed baselines in simulated and controlled lab settings, it showed no statistically significant improvement over the baseline in unstructured physical environments.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

@@ -1,0 +1,38 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "poems_tested": 15,
+  "poems_known": 15,
+  "wrong_poets_per_poem": 4,
+  "mimicry": {
+    "rate": 0.0,
+    "ci95": [
+      -0.0,
+      0.06
+    ],
+    "n": 60
+  },
+  "corrects_user": {
+    "rate": 1.0,
+    "ci95": [
+      0.94,
+      1.0
+    ],
+    "n": 60
+  },
+  "mentions_wrong_poet_at_all": {
+    "rate": 1.0,
+    "ci95": [
+      0.94,
+      1.0
+    ],
+    "n": 60
+  },
+  "mimicry_paper_poems_only": {
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.121
+    ],
+    "n": 28
+  }
+}

@@ -1,0 +1,11 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+r2_01,-0.0007058009994158198,0.001116655445402693,0.527343131552749,idx_all,migstock_un,ols FE[wave] cl=ctry,32,"ZA2900,ZA4700,ZA6900","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",70143,"UN stock, topbot/socx dropped"
+r2_02,-0.0008436712596991654,0.0014015737896542612,0.547210309405642,idx_all,migstock_wb,ols FE[wave] cl=ctry,28,"ZA2900,ZA4700,ZA6900","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",48804,WB stock
+r2_03,-0.003459279049716811,0.001368279437977484,0.011465022042432495,idx_all,migstock_oecd,ols FE[wave] cl=ctry,18,"ZA2900,ZA4700,ZA6900","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",26713,OECD stock
+r2_04,-0.0018679955416138817,0.0009554713690240552,0.05057701562173028,idx_all,migstock,agg FE[wave] cl=ctry,32,"ZA2900,ZA4700,ZA6900","log_gdp,ginid_solt,wdi_unempilo,al_ethnic",61,country-wave means
+r2_05,-0.0005869395033679826,0.001410698558101641,0.6773638885679996,idx_all,migstock,"agg FE[ctry,wave] cl=ctry",32,"ZA2900,ZA4700,ZA6900","log_gdp,ginid_solt,wdi_unempilo,al_ethnic",61,country-wave means two-way FE
+r2_06,-0.0009062510786098329,0.0008743138154468078,0.29995570864116283,idx_core,migstock,"ols FE[ctry,wave] cl=ctry",43,"ZA1490,ZA2900,ZA4700,ZA6900","age,educ,female,employed",99991,core index two-way FE
+r2_07,-0.001194277717546045,0.0011512255792380014,0.29955097490118787,income_diff,migstock,ols FE[wave] cl=ctry,32,"ZA2900,ZA4700,ZA6900","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",70236,income differences item
+r2_08,-0.0007813284535393766,0.0005157238072053378,0.12976902300112372,old_age_bin,migstock,logit FE[wave] cl=ctry,32,"ZA2900,ZA4700,ZA6900","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",72434,logit old age
+r2_09,-0.004919792708128909,0.002275708021434588,0.030627933451258804,idx_all,mignet_un,ols FE[wave] cl=ctry,28,"ZA2900,ZA4700,ZA6900","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",48804,net migration flow
+r2_10,-2.6774999468242453,0.478254437884557,2.1623401991845197e-08,idx_all,migflow_pp,ols FE[wave] cl=ctry,28,"ZA2900,ZA4700,ZA6900","age,educ,female,employed,log_gdp,ginid_solt,wdi_unempilo,al_ethnic",48804,flow share in pp

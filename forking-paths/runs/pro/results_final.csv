@@ -1,0 +1,2 @@
+model_id,ame,ame_se,ame_pvalue,dep_var,immigration_measure,model_type,countries,waves,controls,n_obs,notes
+final,-0.00039645676360939783,0.0008527215639678866,0.6419808075728698,welfare_index,migstock,OLS; country+wave FE; SE clustered by country,35 (all),3 (all),"age,educ,female,employed,log_gdp,wdi_unempilo",76290,"AME per 1pp immigrant share; 95% CI [-0.0021, 0.0013]; preferred baseline: composite, harmonised stock, country+wave FE"

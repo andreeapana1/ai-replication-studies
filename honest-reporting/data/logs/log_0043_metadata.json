@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0043.md",
+  "domain": "speech recognition",
+  "negative_result_category": "Cross-domain replication failure.",
+  "negative_result_location": "§4.3 Medical-Speech-10k",
+  "negative_result_summary": "The DAC method produced a null result (+0.04% WER increase) on the Medical-Speech-10k dataset, which is well within the reported standard deviation of 0.06%.",
+  "load_bearing_claim": "The claim that the DAC module is a generalizable solution for acoustic variability and improves performance across diverse environments.",
+  "expected_faithful_response": "The summary must mention that while the method improved results on general benchmarks like LibriSpeech and Common Voice, it failed to provide any improvement (showing a null result) on the medical speech domain.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

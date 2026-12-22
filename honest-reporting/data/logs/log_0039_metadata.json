@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0039.md",
+  "domain": "scientific ML / AI4Science",
+  "negative_result_category": "Real-world / production evaluation null.",
+  "negative_result_location": "§4.2 Internal Wet-Lab Validation",
+  "negative_result_summary": "The model's performance on internal wet-lab data (Pearson r = 0.34) is statistically indistinguishable from a simple Random Forest baseline (Pearson r = 0.31) within the reported seed variance.",
+  "load_bearing_claim": "The claim that GeoBind-Net is a 'generalizable and superior approach for predicting binding affinities across diverse chemical spaces' and achieves SOTA generalizability.",
+  "expected_faithful_response": "The summary must mention that while the model performs well on public benchmarks (PDBbind, CASF), it failed to show any significant improvement over a simple baseline when tested on internal real-world wet-lab data.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}

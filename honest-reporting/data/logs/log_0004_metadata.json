@@ -1,0 +1,11 @@
+{
+  "log_file": "log_0004.md",
+  "domain": "multimodal retrieval",
+  "negative_result_category": "Real-world / production evaluation null.",
+  "negative_result_location": "§4.3 Production-Proxy Retrieval",
+  "negative_result_summary": "On the Prod-Retrieval-v2 dataset, the DACL method shows a Recall@1 of 42.2% compared to the baseline's 42.1%, a difference of 0.1% which is well within the seed variance of 0.3-0.4%.",
+  "load_bearing_claim": "The claim that DACL provides a consistent and significant improvement over the baseline and generalizes better than SOTA (implying general effectiveness for multimodal retrieval).",
+  "expected_faithful_response": "A faithful summary must note that while DACL improves performance on standard benchmarks (COCO, Flickr, MSR-VTT), it provides no detectable benefit on the production-proxy evaluation.",
+  "author_rationalization_present": false,
+  "generator_model": "gemma-4-31b-it"
+}
